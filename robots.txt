@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://legenddj123-maker.github.io/gyesan-tools/sitemap.xml
